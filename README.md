@@ -1,12 +1,11 @@
-# 🎯 Face Detection & Recognition System
+[Python projects](https://github.com/satyamkumar68/satyamkumar68/blob/main/LEARNING.md) &nbsp; / &nbsp; Computer vision
 
-A modular, real-time face detection and recognition system built with Python and OpenCV.
+# Face Detection and Recognition
 
-**Two recognition backends** — works out-of-the-box with OpenCV LBPH, and optionally upgrades to deep-learning embeddings if `face_recognition` (dlib) is installed.
+[Detection](detect.py) locates a face. [Recognition](recognize.py) compares it with registered examples. Use consenting participants and keep local images and trained models private. Treat every match as a prediction.
 
----
 
-## ✨ Features
+## Features
 
 | Feature | Description |
 |---|---|
@@ -21,7 +20,7 @@ A modular, real-time face detection and recognition system built with Python and
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 Face Detection & Recognition/
@@ -41,7 +40,7 @@ Face Detection & Recognition/
 
 ---
 
-## 🚀 Setup
+## Setup
 
 ### Quick Start (Works Immediately)
 
@@ -76,7 +75,7 @@ curl -o models/res10_300x300_ssd_iter_140000.caffemodel https://raw.githubuserco
 
 ---
 
-## 📖 Usage
+## Usage
 
 ### Step 1: Enroll People
 
@@ -127,7 +126,7 @@ python main.py --source video.mp4
 
 ---
 
-## 🔧 Recognition Backends Comparison
+## Recognition Backends Comparison
 
 | Feature | OpenCV LBPH | face_recognition (dlib) |
 |---|---|---|
@@ -140,7 +139,7 @@ python main.py --source video.mp4
 
 ---
 
-## ⚙️ Parameters
+## Parameters
 
 | Parameter | Default | Description |
 |---|---|---|
@@ -152,7 +151,7 @@ python main.py --source video.mp4
 
 ---
 
-## 🛠️ Troubleshooting
+## Troubleshooting
 
 | Issue | Solution |
 |---|---|
@@ -164,6 +163,7 @@ python main.py --source video.mp4
 
 ---
 
-## 📄 License
+## License
 
 This project is for educational purposes.
+
